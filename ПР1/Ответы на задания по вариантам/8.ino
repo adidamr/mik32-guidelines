@@ -1,0 +1,8 @@
+void setup() {
+  Serial.begin(9600);
+  Serial.println("Hello world");
+  Serial.println(32);
+}
+
+void loop() {
+}
